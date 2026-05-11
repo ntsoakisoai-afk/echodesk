@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Echo — AI Support Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Chatbot header -->
+    <header class="header">
+      <div class="logo">E</div>
+      <div>
+        <h1>Echo</h1>
+        <p class="subtitle">AI Support Assistant</p>
+      </div>
+    </header>
+
+    <!-- Chat / result area -->
+    <section class="chat" id="chat">
+      <div class="message bot">
+        Hello, I am Echo. How can I assist you today?
+      </div>
+    </section>
+
+    <!-- Input -->
+    <form class="input-row" id="ticket-form">
+      <input
+        type="text"
+        id="ticket-input"
+        placeholder="Describe your issue..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+
+    <!-- Ticket history -->
+    <section class="history">
+      <h2>Recent Tickets</h2>
+      <ul id="history-list">
+        <li class="empty">No tickets yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
